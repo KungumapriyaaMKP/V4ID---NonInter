@@ -6,7 +6,7 @@ A fast, zero-dependency, non-animated static Single Page Application (SPA) for *
 
 - `index.html` — Main SPA markup, SEO meta tags, Open Graph tags, and LocalBusiness JSON-LD schema
 - `styles.css` — Fully responsive, non-animated editorial styling
-- `app.js` — Hash-based SPA routing (`#home`, `#services`, `#portfolio`, `#estimator`, `#contact`), portfolio filtering, interactive budget guide, and form validation
+- `app.js` — Hash-based SPA routing (`#home`, `#services`, `#portfolio`, `#contact`), portfolio filtering, and form validation
 - `assets/modular-kitchen.jpg` — Local interior photography asset
 - `favicon.svg` — Branded V4 SVG favicon
 - `netlify.toml`, `vercel.json`, `_redirects` — Production hosting, SPA routing, caching, and security headers
